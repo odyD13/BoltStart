@@ -1,0 +1,8 @@
+{
+  "id": "fastify-better-auth-mongodb",
+  "name": "Fastify + Better Auth (MongoDB)",
+  "description": "Fastify 5 REST API with Better Auth authentication, MongoDB driver (@fastify/mongodb), CORS, and strict native TypeScript.",
+  "version": "1.0.0",
+  "tags": ["Fastify 5", "Better Auth", "MongoDB", "TypeScript"],
+  "icon": "server"
+}

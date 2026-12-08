@@ -1,0 +1,8 @@
+{
+  "id": "fastify-better-auth-postgres",
+  "name": "Fastify + Better Auth (PostgreSQL)",
+  "description": "Fastify 5 REST API with Better Auth authentication, PostgreSQL connection pool (@fastify/postgres), CORS, and strict native TypeScript.",
+  "version": "1.0.0",
+  "tags": ["Fastify 5", "Better Auth", "PostgreSQL", "TypeScript"],
+  "icon": "database"
+}

@@ -1,0 +1,24 @@
+{
+  "id": "zustand",
+  "name": "Zustand",
+  "description": "Lightweight reactive state management with a typed counter store and ready-to-use demo.",
+  "category": "State",
+  "compatibleBases": ["react-vite-ts"],
+  "dependencies": {
+    "zustand": "^5.0.0"
+  },
+  "devDependencies": {},
+  "scripts": {},
+  "injections": [
+    {
+      "targetFile": "src/App.tsx",
+      "slot": "// @slot:imports",
+      "content": "import { CounterDemo } from \"./components/CounterDemo\";"
+    },
+    {
+      "targetFile": "src/App.tsx",
+      "slot": "{/* @slot:content */}",
+      "content": "<CounterDemo />"
+    }
+  ]
+}

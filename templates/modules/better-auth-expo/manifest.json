@@ -1,0 +1,32 @@
+{
+  "id": "better-auth-expo",
+  "name": "Better Auth Expo",
+  "description": "Adds @better-auth/expo plugin and mobile deep-link trustedOrigins ({{projectName}}:// and dev exp://) for Expo clients.",
+  "category": "Auth",
+  "compatibleBases": [
+    "fastify-better-auth-mongodb",
+    "fastify-better-auth-postgres"
+  ],
+  "dependencies": {
+    "@better-auth/expo": "^1.7.29"
+  },
+  "devDependencies": {},
+  "scripts": {},
+  "injections": [
+    {
+      "targetFile": "src/lib/auth.ts",
+      "slot": "// @slot:auth-imports",
+      "content": "import { expo } from \"@better-auth/expo\";"
+    },
+    {
+      "targetFile": "src/lib/auth.ts",
+      "slot": "// @slot:auth-plugins",
+      "content": "expo(),"
+    },
+    {
+      "targetFile": "src/lib/auth.ts",
+      "slot": "// @slot:auth-trusted-origins",
+      "content": "\"{{projectName}}://\",\n...(process.env.NODE_ENV === \"development\"\n    ? [\"exp://\", \"exp://**\", \"exp://192.168.*.*:*/**\"]\n    : []),"
+    }
+  ]
+}

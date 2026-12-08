@@ -1,0 +1,21 @@
+{
+  "id": "tailwind",
+  "name": "Tailwind CSS",
+  "description": "Utility-first CSS framework with PostCSS plugin configuration and @import injection.",
+  "category": "Styling",
+  "compatibleBases": ["react-vite-ts"],
+  "dependencies": {},
+  "devDependencies": {
+    "tailwindcss": "^4.1.0",
+    "@tailwindcss/postcss": "^4.1.0",
+    "postcss": "^8.5.0"
+  },
+  "scripts": {},
+  "injections": [
+    {
+      "targetFile": "src/index.css",
+      "slot": "/* @slot:css-imports */",
+      "content": "@import \"tailwindcss\";"
+    }
+  ]
+}

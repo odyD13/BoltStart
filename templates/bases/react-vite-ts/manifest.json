@@ -1,0 +1,8 @@
+{
+  "id": "react-vite-ts",
+  "name": "React + Vite + TS",
+  "description": "Minimal modern React 19 single-page app powered by Vite and strict TypeScript.",
+  "version": "1.0.0",
+  "tags": ["React 19", "Vite", "TypeScript"],
+  "icon": "atom"
+}
